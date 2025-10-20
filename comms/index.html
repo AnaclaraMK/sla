@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NYAA SPACE</title>
+<style>
+/* -------------------- GLOBAL STYLE -------------------- */
+:root {
+  --pink-light: #fdeaf4;
+  --pink: #f7c6d9;
+  --pink-dark: #d891b3;
+  --brown: #8a6c73;
+  --white: #fff;
+  --font-main: "Poppins", "Verdana", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: var(--pink-light);
+  font-family: var(--font-main);
+  color: var(--brown);
+}
+
+/* -------------------- HEADER -------------------- */
+header {
+  background: var(--pink);
+  text-align: center;
+  padding: 2rem 1rem;
+  border-bottom: 3px double var(--pink-dark);
+}
+
+header h1 {
+  margin: 0;
+  font-family: "Georgia", serif;
+  color: var(--pink-dark);
+  font-size: 2.8rem;
+  letter-spacing: 2px;
+}
+
+header p {
+  color: #a77a8b;
+  font-size: 0.9rem;
+}
+
+/* -------------------- MAIN LAYOUT -------------------- */
+main {
+  display: grid;
+  grid-template-columns: 1fr 3fr 1fr;
+  gap: 1rem;
+  padding: 1rem;
+  max-width: 1100px;
+  margin: auto;
+}
+
+@media (max-width: 900px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* -------------------- SIDEBAR -------------------- */
+aside {
+  background: var(--white);
+  border: 2px dashed var(--pink);
+  border-radius: 16px;
+  padding: 1rem;
+}
+
+aside h2 {
+  color: var(--pink-dark);
+  font-size: 1rem;
+  border-bottom: 1px dashed var(--pink);
+  padding-bottom: 0.3rem;
+  margin-bottom: 0.5rem;
+}
+
+aside ul {
+  list-style: none;
+  padding: 0;
+}
+
+aside li {
+  margin-bottom: 0.5rem;
+}
+
+aside a {
+  text-decoration: none;
+  color: var(--pink-dark);
+  transition: 0.2s;
+}
+
+aside a:hover {
+  color: #b16d8c;
+}
+
+/* -------------------- CONTENT -------------------- */
+section.content {
+  background: var(--white);
+  border-radius: 16px;
+  border: 2px solid var(--pink);
+  padding: 1.5rem;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+.content h2 {
+  color: var(--pink-dark);
+  text-align: center;
+  margin-top: 0;
+}
+
+.content p {
+  line-height: 1.7em;
+  font-size: 0.95rem;
+}
+
+.button {
+  display: inline-block;
+  background: var(--pink);
+  border: 1px solid var(--pink-dark);
+  border-radius: 8px;
+  color: var(--brown);
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.button:hover {
+  background: var(--pink-dark);
+  color: var(--white);
+}
+
+/* -------------------- RIGHT PANEL -------------------- */
+.rightbar img {
+  width: 100%;
+  border-radius: 12px;
+  border: 2px dashed var(--pink);
+}
+
+.rightbar p {
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+/* -------------------- FOOTER -------------------- */
+footer {
+  background: var(--pink);
+  color: var(--brown);
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.85rem;
+  border-top: 3px double var(--pink-dark);
+  margin-top: 1rem;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>NYAA SPACE</h1>
+  <p>｡･:*:･ﾟ★ A cute pastel corner on the internet ☆ﾟ･:*:･｡</p>
+</header>
+
+<main>
+  <!-- LEFT SIDEBAR -->
+  <aside class="leftbar">
+    <h2>Navigation</h2>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About Me</a></li>
+      <li><a href="#">Art</a></li>
+      <li><a href="#">Diary</a></li>
+      <li><a href="#">Guestbook</a></li>
+    </ul>
+
+    <h2>Extras</h2>
+    <ul>
+      <li><a href="#">Links</a></li>
+      <li><a href="#">Resources</a></li>
+      <li><a href="#">Credits</a></li>
+    </ul>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <section class="content">
+    <h2>Welcome to NYAA!</h2>
+    <p>Hello! I’m Fizzy — a 20-year-old illustration student who adores cute things and cozy web spaces. This little website is my personal world of art, hobbies, and gentle thoughts. ♡</p>
+    <p>Feel free to explore and find something that makes you smile. I update this place whenever inspiration strikes — like a digital diary full of pink sparkles and soft tunes 🎀</p>
+    <a href="#" class="button">Read More</a>
+  </section>
+
+  <!-- RIGHT SIDEBAR -->
+  <aside class="rightbar">
+    <h2>Latest Photo</h2>
+    <img src="https://i.imgur.com/LbUoK3R.png" alt="Cute plushie">
+    <p>My favorite plushie ☁</p>
+
+    <h2>Comment Box</h2>
+    <p>Leave a message! (✿◠‿◠)</p>
+    <a href="#" class="button">Say Hi!</a>
+  </aside>
+</main>
+
+<footer>
+  © 2025 NYAA SPACE — designed with love ♡
+</footer>
+
+</body>
+</html>
